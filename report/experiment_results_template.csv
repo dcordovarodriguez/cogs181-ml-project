@@ -1,0 +1,5 @@
+run_name,dataset_name,model_type,hidden_size,seq_len,num_iters,test_loss,test_bpc,notes
+shakespeare_rnn_h128,shakespeare,rnn,128,128,3000,2.1804,3.1456,
+shakespeare_lstm_h128,shakespeare,lstm,128,128,3000,1.9429,2.8030,
+dickens_rnn_h128,dickens,rnn,128,128,3000,2.0080,2.8970,
+dickens_lstm_h128,dickens,lstm,128,128,3000,1.7034,2.4575,

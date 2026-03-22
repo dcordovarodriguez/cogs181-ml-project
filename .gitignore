@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+myenv/
+Archive.zip
+Screen Recording*
+data/dickens_raw_great_expectations.txt
+Screen Recording*

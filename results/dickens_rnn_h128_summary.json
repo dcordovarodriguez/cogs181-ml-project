@@ -1,0 +1,10 @@
+{
+  "run_name": "dickens_rnn_h128",
+  "dataset_name": "dickens",
+  "model_type": "rnn",
+  "hidden_size": 128,
+  "seq_len": 128,
+  "num_iters": 3000,
+  "test_loss": 2.0080439537763595,
+  "test_bpc": 2.8969950540002207
+}

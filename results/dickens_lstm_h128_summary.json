@@ -1,0 +1,10 @@
+{
+  "run_name": "dickens_lstm_h128",
+  "dataset_name": "dickens",
+  "model_type": "lstm",
+  "hidden_size": 128,
+  "seq_len": 128,
+  "num_iters": 3000,
+  "test_loss": 1.7034189850091934,
+  "test_bpc": 2.4575141222288748
+}

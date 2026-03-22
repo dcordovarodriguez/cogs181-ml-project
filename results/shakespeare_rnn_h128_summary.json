@@ -1,0 +1,10 @@
+{
+  "run_name": "shakespeare_rnn_h128",
+  "dataset_name": "shakespeare",
+  "model_type": "rnn",
+  "hidden_size": 128,
+  "seq_len": 128,
+  "num_iters": 3000,
+  "test_loss": 2.180351307988167,
+  "test_bpc": 3.1455820194302935
+}

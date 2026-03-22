@@ -1,0 +1,10 @@
+{
+  "run_name": "shakespeare_lstm_h128",
+  "dataset_name": "shakespeare",
+  "model_type": "lstm",
+  "hidden_size": 128,
+  "seq_len": 128,
+  "num_iters": 3000,
+  "test_loss": 1.9428783297538756,
+  "test_bpc": 2.8029809313865486
+}
